@@ -120,3 +120,26 @@ Farm & Charm 1.1.31 (https://www.curseforge.com/minecraft/mc-mods/lets-do-farm-c
 4. Дальше гибридный движок, тесты тех же модов, потом серверные механики.
 5. Изолированные тестовые миры; копательный, основной и мир драконов —
    последующие механики. Не вайпать основной мир.
+
+## Тест H — таверны, мебель, фермы (пользователь одобрил 16.12.2026)
+- Kaleidoscope Tavern: https://modrinth.com/project/r9RZvhiJ/version/W9ILsQt7
+- Kaleidoscope World Liquor: https://modrinth.com/mod/kaleidoscope-world-liquor
+- Kaleidoscope: Mellow (бывший Tavern: Decor, один мод): https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-mellow
+- Let's Do Vinery: https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery
+- Let's Do Brewery Farm&Charm Compat: https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery-farm-charm-compat
+- Medieval Furnishings: https://www.curseforge.com/minecraft/mc-mods/medieval-furnishings-medieval-furniture-decoration
+- Fantasy's Furniture (неофициальный порт, проверить автора и версию): https://www.curseforge.com/minecraft/mc-mods/fantasy-furniture
+- Handcrafted: https://modrinth.com/mod/handcrafted
+- Macaw's Furniture: https://www.curseforge.com/minecraft/mc-mods/macaws-furniture/files/7255584
+- Another Furniture: https://modrinth.com/mod/another-furniture
+- Livestock (Kosmo): https://www.curseforge.com/minecraft/mc-mods/vanilla-livestock/files/10094695 — отдельно проверить конфликт замены животных со SWEM и DragN.
+- Incubation: https://modrinth.com/mod/incubation
+- Farmers Structures: https://www.curseforge.com/minecraft/mc-mods/farmers-structures
+Farm & Charm уже включён в G. Не устанавливать второй раз.
+## Тест I — генерация и блоки (первый выбор)
+- Dynamic Waters: https://modrinth.com/mod/dynamic-waters-realistic-flowing-rivers
+- Tectonic: https://modrinth.com/mod/tectonic
+- Nature's Spirit: https://modrinth.com/mod/natures-spirit
+- Chipped: https://modrinth.com/mod/chipped
+- Rechiseled: https://modrinth.com/mod/rechiseled
+Использовать один основной набор генерации в новом тестовом мире. Dynamic Waters заявляет поддержку Tectonic; проверять течение, спавн, FPS/TPS, разрывы границ, генерацию ферм и культур. Не устанавливать альтернативные генераторы поверх этого набора. Континентальный пресет будет настроен после теста. Библиотеки брать по официальным метаданным конкретного файла, не дублировать один mod ID.
