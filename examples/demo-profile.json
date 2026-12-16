@@ -1,0 +1,10 @@
+{
+  "schema": "everwyn-demo-profile-v1",
+  "profile": {
+    "name": "Aelwyn",
+    "race": "Эльф",
+    "job": "Фермер",
+    "title": "Обычный житель",
+    "raceIcon": true
+  }
+}
