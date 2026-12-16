@@ -30,19 +30,35 @@
 Farmer's Delight 1.21.1-1.2.9 NeoForge:
 https://modrinth.com/mod/farmers-delight/version/opCbq7uB
 Проверка культур, готовки, блюд, эффектов.
+- Hands-On Delight 1.9.0+1.21.1-neoforge: https://modrinth.com/mod/handson-delight/version/c4xEMHT4
+- Diegesis 1.0.0-beta.22+1.21.1-neoforge: https://modrinth.com/mod/diegesis-api/version/1.0.0-beta.22%2B1.21.1-neoforge
+  Проверить совместимость выбранной версии Farmer's Delight и интерактивных станций с двумя клиентами.
 
-## Тест D — животноводство (ещё не добавлено)
-- Tom's Livestock Overhaul 1.0.0.1, NeoForge 1.21.1:
-  https://www.curseforge.com/minecraft/mc-mods/toms-livestock-overhaul
-  Генетика овец, коров, свиней, кур и волков; потенциально меньше пересечения с SWEM.
-- DragN's Livestock Overhaul 4.0.1, NeoForge 1.21.1:
-  https://www.curseforge.com/minecraft/mc-mods/dragns-livestock-overhaul
-  Новые модели, текстуры, генетика; меняет также лошадей, поэтому высокий риск
-  пересечения с SWEM. Проверять отдельно. Выбрать один подходящий мод.
-- После независимых тестов объединить A+B+C и выбранный D в новом профиле;
-  зафиксировать все версии, хэши и конфиги. Не копировать в постоянный мир.
-- Следующие этапы: погода (проверить Living Wind и альтернативы), питомцы,
-  расы и профессии, торговля, поселения, боссы, оптимизация.
+## Тест D — животноводство и интеграция со SWEM
+- DragN's Livestock Overhaul 4.0.1 (выбран вместо Tom's), NeoForge 1.21.1:
+  https://www.curseforge.com/minecraft/mc-mods/dragns-livestock-overhaul/files/10318277
+- Сначала отдельно, затем вместе со SWEM. Проверить конфигурацию замены ванильных лошадей и спавна; если возможно, отключить замену лошадей DragN, оставив остальной скот. Точное имя параметра пока не подтверждено.
+- Не использовать сторонний датапак конверсии лошадей для 1.18.2/1.20.1 без проверки и адаптации для 1.21.1. Не заменять существующих прирученных лошадей автоматически.
+- Проверить спавн, разведение, приручение, кормление, рецепты продуктов, перезаход и сохранение.
+
+## Тест E — мебель, лесорубство (кандидаты)
+| Мод | Версия для 1.21.1 NeoForge | Источник |
+| --- | --- | --- |
+| Hollow Furnishings | 0.1.5 | https://www.curseforge.com/minecraft/mc-mods/hollow-furnishings-horror-furniture-decoration/files/9550324 |
+| Komorebi Living | 1.0.4 | https://www.curseforge.com/minecraft/mc-mods/komorebi-living-japanese-furniture-collection/files/9740526 |
+| Timber Tales | 1.1.3 | https://www.curseforge.com/minecraft/mc-mods/timber-tales-dynamic-tree-system/files/8967432 |
+| Raven Night | отложен — найден только Bedrock Add-On | https://www.curseforge.com/minecraft-bedrock/addons/raven-night-haunted-furniture-halloween-decor |
+
+Для Raven Night не подтвержден официальный Java-релиз. В качестве возможной альтернативы можно предложить Medieval Furnishings, но без согласия не добавлять.
+Проверить рецепты, размещение, взаимодействия с мебелью, производительность. Timber Tales — физика рубки деревьев; проверить защиту приватов и серверную нагрузку.
+
+## Тест F — HUD (клиентский кандидат)
+Raven's RPG Resource Orbs 1.0.4+1.21.1 NeoForge (beta):
+https://modrinth.com/mod/dynamic-resource-bars/version/OQXt8HqI
+Проверить HUD здоровья, голода, брони, совместимость с будущими расами/магией и обязательную библиотеку по метаданным. Мод сам по себе не создаёт систему маны.
+Устанавливать на клиент; не включать в выделенный сервер без подтверждённой необходимости.
+
+После независимых тестов объединить A–F в новый профиль, зафиксировать все версии, хэши и конфиги. Все новые позиции — пока кандидаты, не загружены и не проверены в игре. Следующие этапы: погода, питомцы, расы, профессии, торговля, поселения, боссы, оптимизация.
 
 ## Контроль качества (не выполнено)
 1. 10 минут запуск без ошибок, новый одиночный мир.
