@@ -60,6 +60,33 @@ https://modrinth.com/mod/dynamic-resource-bars/version/OQXt8HqI
 
 После независимых тестов объединить A–F в новый профиль, зафиксировать все версии, хэши и конфиги. Все новые позиции — пока кандидаты, не загружены и не проверены в игре. Следующие этапы: погода, питомцы, расы, профессии, торговля, поселения, боссы, оптимизация.
 
+## Дополнения к основным модам (кандидаты 16.12.2026)
+Все ниже — предложения для тестов, не установленный состав. Требуются проверка точных зависимостей, лицензий, совместный запуск и согласование финального набора.
+
+### SWEM 1.21.1 NeoForge
+| Дополнение | Версия кандидата | Источник |
+| --- | --- | --- |
+| SWEM Addendum | 1.0.1 | https://www.curseforge.com/minecraft/mc-mods/swem-addendum |
+| SWEM Addendum Spawner | 1.0.0 | https://www.curseforge.com/minecraft/mc-mods/swem-addendum-spawner |
+| Tre's Tack Shop | 5.2.1 | https://www.curseforge.com/minecraft/mc-mods/tres-tack-shop |
+| The Luminara Collection | 1.3.0 | https://www.curseforge.com/minecraft/mc-mods/the-luminara-collection/files/7708062 |
+| SWEM Ranch Hands | 0.20.188 | https://www.curseforge.com/minecraft/mc-mods/swem-ranch-hands |
+| SwemCull (только клиент) | 1.1.0 | https://www.curseforge.com/minecraft/mc-mods/swemcull/files/9183598 |
+
+Проверить Addendum, затем спавнер, затем совместный спавн с DragN's. Амуниция отдельно, Ranch Hands — отдельно (нагрузка NPC, права и сохранение профессии конюха для игроков). SwemCull тестировать с десятками лошадей; производительность не гарантируется.
+
+### Book of Dragons 1.21.1 NeoForge
+- Draggle-Tail Utils 2.4-1.21.1: https://modrinth.com/mod/draggle-tail-utils/version/GZhjO4Id — новые предметы, виды и механики, проверить спавн охотников и ограничения мира драконов.
+- Playable Dragons 3.7.0: https://modrinth.com/mod/playabledragons/version/eEJHmTH5 — отдельный эксперимент; требует Book of Dragons >=1.4.1 и FAUNA >=1.1, клиент и сервер. Встроены Geno Studio, Roost, Swatchbook: отдельные JAR не ставить. Проверить права на смену формы, изменение генетики, внешнюю облачную библиотеку/рынок и возможность отключения, экономику и приватность. Не включать в основную сборку до проверки.
+
+### DragN's Livestock Overhaul
+Оригинальные аддоны пока только Forge 1.20.1: Pets, Permafrost, Reptiles, Scraps & Extras. Не устанавливать в нашу 1.21.1; ждать портов.
+- https://www.curseforge.com/minecraft/mc-mods/dragns-livestock-overhaul-pets-addon
+- https://www.curseforge.com/minecraft/mc-mods/dragns-livestock-overhaul-permafrost
+- https://www.curseforge.com/minecraft/mc-mods/dragns-lo-reptiles
+- https://www.curseforge.com/minecraft/mc-mods/dragns-lo-scraps-extras
+Альтернативный независимый кандидат: K9 & Kitties 0.1.0 (новый мод) — https://www.curseforge.com/minecraft/mc-mods/k9-kitties/files/10310006 . Проверить породы и генетику, конфликты с DragN's и SWEM. Redomesticate 2.2.0 — https://modrinth.com/mod/redomesticate/version/VEnQDhEZ — отдельная альтернатива поведения приручённых существ, не ставить одновременно до проверки, исключить вмешательство в механизм драконов и лошадей.
+
 ## Контроль качества (не выполнено)
 1. 10 минут запуск без ошибок, новый одиночный мир.
 2. Dedicated NeoForge: соединение 2 клиентов, проверка движений/анимаций,
