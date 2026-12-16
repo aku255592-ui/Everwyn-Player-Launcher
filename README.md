@@ -3,7 +3,7 @@
 <p align="center">A quiet fantasy world, built together.</p>
 <p align="center"><img src="assets/hero.jpg" width="900" alt="Everwyn fantasy landscape"></p>
 
-<p align="center">Minecraft 1.21.1 · NeoForge · Player Preview 0.3 · In development</p>
+<p align="center">Minecraft 1.21.1 · NeoForge · Desktop Alpha 0.6 · In development</p>
 
 [English](#english) · [Русский](#русский) · [Roadmap](ROADMAP.md)
 
@@ -13,20 +13,22 @@ Everwyn is an independent community Minecraft project, initially developed for a
 
 This is the public repository for the **player launcher only**. The project is currently a development preview, not a fully functioning Minecraft launcher.
 
-### Available in the preview
+### Desktop Alpha 0.6
+Source: [desktop/](desktop/). Windows bootstrap detects Java 21; the Java desktop client prepares isolated test profiles, downloads pinned Modrinth releases and required dependencies with SHA-512 validation, and supports manual local JAR import. Game launch still uses the official Minecraft Launcher with a separately installed NeoForge profile. Windows bootstrap, actual downloads and game compatibility have not yet been tested. Source archive requires building with Build-Everwyn.cmd.
+
+### Available in the HTML preview
 - Fantasy-inspired player interface, pack preview and settings.
 - Local demo character import (race, profession, title and nickname).
 - Fictional player list, local demo chat and a clearly labelled installation simulation.
 - Local display preferences. The character import does not store the email from the profile.
 
 ### Planned functionality
-- Java 21 x64 detection and an authorized Java runtime download.
-- Installation and updates of verified, compatible modpacks.
+- Full runtime and modpack updates, verified by real client tests.
 - Supported Minecraft and Microsoft account authentication, linked Everwyn account.
 - Multiplayer game launch, site/game/launcher chat and player statistics.
 - Authorized CurseForge and Modrinth integration for content acquisition and dependency resolution.
 
-The public preview does not call either content API, download Minecraft files, start Minecraft, authenticate accounts, or connect to a real game server. The CurseForge API application is for private project development and testing prior to planned public availability; keys will not be bundled in the player launcher.
+The HTML preview does not call either content API, download Minecraft files, start Minecraft, authenticate accounts, or connect to a real game server. The CurseForge API application is for private project development and testing prior to planned public availability; keys will not be bundled in the player launcher.
 
 ### Try it
 1. Download the source from GitHub using **Code → Download ZIP**.
@@ -47,15 +49,18 @@ The project is currently noncommercial and for private testing. The future publi
 
 Этот репозиторий содержит **исключительно игроковую версию прототипа**. Интерфейс, список игроков, локальный чат, импорт тестового профиля и демонстрационная установка работают на уровне HTML-прототипа. Они не подключены к реальному серверу, Minecraft и API скачивания.
 
-### Как посмотреть
+### Настольная альфа 0.6
+Исходники: [desktop/](desktop/). Java 21, отдельные тестовые профили, загрузка релизов Modrinth с проверкой SHA-512, ручной импорт JAR. Для сборки исходников нужен Java JDK 21 и Build-Everwyn.cmd. Реальный запуск игры — через официальный Minecraft Launcher. Windows и загрузка модов ещё требуют проверки.
+
+### Как посмотреть HTML-прототип
 - Нажми **Code → Download ZIP**.
 - Распакуй архив целиком.
 - Открой `index.html` в браузере.
 - Для теста используй вымышленный профиль `examples/demo-profile.json`.
 
-Планируем отдельное настольное приложение с управлением Java, безопасной загрузкой сборки, официальной авторизацией Minecraft, общим чатом и автоматическими обновлениями. Для текущей версии ещё требуется проверка в обычном браузере.
+Планируем привязку учётной записи, самостоятельный запуск игры, общий чат и автообновления.
 
-[Сайт проекта Everwyn (закрытая тестовая версия)](https://everwyn-world.elvenflame16384.chatgpt.site) · [Дорожная карта](ROADMAP.md)
+[Сайт проекта Everwyn (тестовая версия)](https://everwyn-world.elvenflame16384.chatgpt.site) · [Дорожная карта](ROADMAP.md)
 
 Не публикуйте ключи API, пароли и личные данные в Issues или коммитах.
 

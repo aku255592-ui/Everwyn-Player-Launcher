@@ -9,3 +9,10 @@ dist/
 *.log
 .DS_Store
 Thumbs.db
+
+desktop/build/
+desktop/*.jar
+desktop/*.exe
+desktop/runtime/
+desktop/Instances/
+desktop/*.properties

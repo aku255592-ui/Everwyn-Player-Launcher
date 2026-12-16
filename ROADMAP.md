@@ -12,3 +12,7 @@
 - [ ] Signed updates, public release and privacy review.
 
 The unchecked items are planned work, not implemented features.
+
+
+## Desktop Alpha 0.6
+- Source available; test on Windows, download/validate mod packages, and test compatibility in isolated NeoForge worlds before integrating a server.
